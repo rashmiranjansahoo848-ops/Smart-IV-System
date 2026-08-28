@@ -1,0 +1,18 @@
+Required Software and Libraries
+
+1. Arduino IDE
+2. ESP32 by Espressif Systems board package
+3. WiFi library (included with ESP32 Arduino core)
+4. WebServer library (included with ESP32 Arduino core)
+
+Optional for future versions:
+- HX711 library by bogde
+
+ESP32 Board Manager URL:
+https://espressif.github.io/arduino-esp32/package_esp32_index.json
+
+Recommended Board:
+ESP32 Dev Module
+
+Note:
+The current prototype code includes a basic direct HX711 reading method, so no additional HX711 library is required for the provided version.
